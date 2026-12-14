@@ -1,6 +1,6 @@
 # Use Cases: WadLy
 
-<img width="720" height="366" alt="WhatsApp Image 2026-12-10 at 14 45 15" src="https://github.com/user-attachments/assets/5cc69234-d7e2-44c4-b0d7-675b516696de" />
+<img width="720" height="366" alt="usecase" src="usecaseimg.jpeg" />
 
 ## UC1: Add Item
 - **Actor:** Student

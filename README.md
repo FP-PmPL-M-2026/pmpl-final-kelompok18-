@@ -4,7 +4,7 @@ A lightweight terminal Python Command Line Interface (CLI) application **WadLy**
 ## Requirements & Setup
 - **Python**: Python 3.10 or newer (tested on Python 3.14.6)
 - **Dependencies**: None (uses only the Python standard library: `argparse`, `json`, `os`, `sys`)
-- **Storage**: Data is stored automatically in `watchlist.json` in the current working directory (you can override the file path with the `WADLY_DB` environment variable if needed).
+- **Storage**: Data is stored automatically to `watchlist.json` in the current working directory (you can override the file path with the `WADLY_DB` environment variable).
 Clone the repository and move into the project folder:
 ```bash
 git clone https://github.com/FP-PmPL-M-2026/pmpl-final-kelompok18-.git

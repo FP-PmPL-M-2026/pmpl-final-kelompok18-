@@ -8,7 +8,8 @@ A lightweight terminal Python Command Line Interface (CLI) application **WadLy**
 Clone the repository and move into the project folder:
 ```bash
 git clone https://github.com/FP-PmPL-M-2026/pmpl-final-kelompok18-.git
-cd pmpl-final-kelompok18-
+cd pmpl-final-kelompok18-/src
+python wadly.py --help
 ```
 
 ## How to Run

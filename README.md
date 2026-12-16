@@ -8,8 +8,9 @@ A lightweight terminal Python Command Line Interface (CLI) application **WadLy**
 Clone the repository and move into the project folder:
 ```bash
 git clone https://github.com/FP-PmPL-M-2026/pmpl-final-kelompok18-.git
+
 cd pmpl-final-kelompok18-/src
-python wadly.py --help
+wadly --help
 ```
 
 ## How to Run
@@ -25,8 +26,8 @@ python wadly.py list
 On Windows, you can also run commands with `wadly.cmd`:
 
 ```powershell
-.\wadly.cmd --help
-.\wadly.cmd list
+wadly.cmd --help
+wadly.cmd list
 ```
 ### Running Tests
 ```bash
